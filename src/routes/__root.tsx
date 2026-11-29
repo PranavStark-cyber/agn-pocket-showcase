@@ -81,16 +81,29 @@ export const Route = createRootRouteWithContext<{ queryClient: QueryClient }>()(
     meta: [
       { charSet: "utf-8" },
       { name: "viewport", content: "width=device-width, initial-scale=1" },
-      { title: "Lovable App" },
-      { name: "description", content: "Lovable Generated Project" },
-      { name: "author", content: "Lovable" },
-      { property: "og:title", content: "Lovable App" },
-      { property: "og:description", content: "Lovable Generated Project" },
+      { title: "AGN Mobile Centre — Flagship Smartphones & Mobile Tech" },
+      {
+        name: "description",
+        content:
+          "Discover flagship smartphones, smartwatches, wireless audio, and precision mobile accessories at AGN Mobile Centre.",
+      },
+      { name: "author", content: "AGN Mobile Centre" },
+      { property: "og:title", content: "AGN Mobile Centre — Flagship Smartphones & Mobile Tech" },
+      {
+        property: "og:description",
+        content:
+          "Discover flagship smartphones, smartwatches, wireless audio, and precision mobile accessories at AGN Mobile Centre.",
+      },
       { property: "og:type", content: "website" },
       { name: "twitter:card", content: "summary_large_image" },
-      { name: "twitter:site", content: "@Lovable" },
     ],
     links: [
+      { rel: "preconnect", href: "https://fonts.googleapis.com" },
+      { rel: "preconnect", href: "https://fonts.gstatic.com", crossOrigin: "anonymous" },
+      {
+        rel: "stylesheet",
+        href: "https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@500;600;700&display=swap",
+      },
       {
         rel: "stylesheet",
         href: appCss,
